@@ -1,4 +1,6 @@
-## APT är ett paket hanterings verktyg för linux.
+## APT
+
+APT är ett paket hanterings verktyg för linux.
 
 * `apt search` används för att söka olika program och verktyg.
 * `apt update` skaffar information om vilka uppdateringar som finns för alla program.
